@@ -1,0 +1,14 @@
+{
+  "name": "Dermalytix skin-spot logbook",
+  "short_name": "Dermalytix",
+  "description": "Student-built logbook that photographs, measures and tracks skin spots over time. Educational prototype, not a medical diagnosis.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F2F5F7",
+  "theme_color": "#1D4E89",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
